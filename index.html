@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Simple Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, a creative developer and designer building thoughtful digital experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Back to top">JLS<span>.</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-meta">
+          <span class="status"><span class="status-dot"></span> For School Activity Purposes only</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">
+          <span class="hero-line">Hi, I'm <em>Jhon Louie</em></span>
+          <span class="hero-line">And this is my Simple</span>
+          <span class="hero-line hero-line--accent"><span id="rotating-word"></span>Portfolio<span class="hero-cursor" aria-hidden="true">_</span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-intro">I'm an IT student specializing Web and Mobile Application Development in PSU Asingan Campus &amp; 20 years old and willing to learn.</p>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="Profile">
+        <div class="profile-avatar">
+          <img class="profile-photo" id="profile-photo" alt="" hidden />
+          <span class="profile-initials" id="profile-initials" aria-hidden="true">JLS</span>
+          <button class="profile-photo-button" id="profile-photo-button" type="button" aria-label="Add or change profile picture">Add photo</button>
+          <input class="profile-photo-input" id="profile-photo-input" type="file" accept="image/*" />
+        </div>
+        <p class="profile-photo-status" id="profile-photo-status" role="status" aria-live="polite"></p>
+        <div class="profile-copy">
+          <p class="profile-label">Profile</p>
+          <h2>Jhon Louie Salamanca</h2>
+          <p class="profile-role">IT Student &amp; Web Development Beginner</p>
+          <dl class="profile-details">
+            <div>
+              <dt>From</dt>
+              <dd>Domanpot, Asingan, Pangasinan</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@example.com">Ruii@gmail.com</a></dd>
+            </div>
+          </dl>
+          <div class="profile-interests">
+            <section class="profile-hobbies" aria-labelledby="profile-hobbies-title">
+              <div class="profile-hobbies-heading">
+                <h3 id="profile-hobbies-title">Hobbies</h3>
+                <span>Things I enjoy</span>
+              </div>
+              <ul class="profile-hobby-list">
+                <li>Playing Online Games with Friends</li>
+                <li>Watching Anime</li>
+                <li>Learning Something New</li>
+              </ul>
+            </section>
+            <section class="profile-interest-group" aria-labelledby="profile-interests-title">
+              <h3 id="profile-interests-title">Interests</h3>
+              <p>Traveling and bonding with Friends and Family</p>
+            </section>
+          </div>
+          <p class="profile-label">System Project</p>
+          <nav class="project-links" aria-label="Other system projects">
+            <a href="https://ruiii-svg.github.io/SALAMANCA_WS101-lab-1-Github-Repository/?classId=b3329394-7c7d-4858-a429-b9eec391f3e1&assignmentId=00d2cc4f-feb3-4fcf-b93a-304d4ca9ed7c&submissionId=cc5a79db-eff3-5f2e-a718-e65588e45a36" target="_blank" rel="noopener noreferrer">
+              <span>Cover Page Lab Act</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </nav>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
